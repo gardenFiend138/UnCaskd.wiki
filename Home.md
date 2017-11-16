@@ -4,7 +4,7 @@ Welcome to the UnCaskd wiki!
 
 [UnCaskd Heroku] () (stay tuned!)
 
-+ [MVP List] (https://github.com/gardenFiend138/UnCaskd/wiki/MVP-List)
++ [MVP List] ([MVP List](https://github.com/gardenFiend138/UnCaskd/wiki/MVP-List))
 + [Schema] (https://github.com/gardenFiend138/UnCaskd/wiki/Database-Schema)
 + [Routes] (https://github.com/gardenFiend138/UnCaskd/wiki/Routes) 
 + [Sample State] (https://github.com/gardenFiend138/UnCaskd/wiki/Sample-State)
