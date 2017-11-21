@@ -88,7 +88,7 @@ updated_at | datetime | not null
 Columns | Data Type| Notes
 --- | --- | ---
 id | integer | not null, primary key
-name | string | not null
+type | string | not null
 description | text | not null
 created_at | datetime | not null
 updated_at | datetime | not null
