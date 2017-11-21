@@ -41,7 +41,7 @@ updated_at | datetime | not null
 
 ****
 
-### cheers
+## cheers
 Columns | Data Type | Notes
 --- | --- | ---
 id | integer | primary key, not null
