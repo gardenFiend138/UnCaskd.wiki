@@ -1,4 +1,4 @@
-##users
+## users
 
 Column | Data Type | Notes
 --- | --- | ---
@@ -13,7 +13,7 @@ updated_at | datetime | not null
 
 ****
 
-##checkins
+## checkins
 
 Columns | Data Type | Notes
 --- | --- | ---
@@ -26,7 +26,7 @@ updated_at | datetime | not null
 
 ****
 
-##comments
+## comments
 
 Columns | Data Type | Notes
 --- | --- | ---
@@ -41,7 +41,7 @@ updated_at | datetime | not null
 
 ****
 
-##friends
+## friends
 
 Columns | Data Type | Notes
 --- | --- | ---
@@ -55,7 +55,7 @@ updated_at | datetime | not null
 
 ****
 
-##whiskies
+## whiskies
 
 Columns | Data Type | Notes
 --- | --- | ---
@@ -70,7 +70,7 @@ updated_at | datetime | not null
 
 ****
 
-##distilleries
+## distilleries
 
 Columns | Data Type | Notes
 --- | --- | ---
@@ -83,7 +83,7 @@ updated_at | datetime | not null
 
 ****
 
-##styles
+## styles
 
 Columns | Data Type| Notes
 --- | --- | ---
