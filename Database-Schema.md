@@ -41,6 +41,15 @@ updated_at | datetime | not null
 
 ****
 
+### cheers
+Columns | Data Type | Notes
+--- | --- | ---
+id | integer | primary key, not null
+checkin_id | integer | foreign key, indexed, not null
+user_id | integer | foreign key, indexed, not null
+
+****
+
 ## friends
 
 Columns | Data Type | Notes
