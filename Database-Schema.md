@@ -1,4 +1,4 @@
-`#users`
+`## users`
 
 Column | Data Type | Notes
 --- | --- | ---
@@ -11,8 +11,9 @@ image_url | string | not null; default image
 created_at | datetime | not null
 updated_at | datetime | not null
 
+****
 
-###`checkins`
+`## checkins`
 
 Columns | Data Type | Notes
 --- | --- | ---
@@ -23,7 +24,9 @@ rating | float | not null
 created_at | datetime | not null
 updated_at | datetime | not null
 
-###`comments`
+****
+
+`## comments`
 
 Columns | Data Type | Notes
 --- | --- | ---
@@ -36,7 +39,9 @@ updated_at | datetime | not null
 
   * `author_id` references `users`
 
-###`friends`
+****
+
+`## friends`
 
 Columns | Data Type | Notes
 --- | --- | ---
@@ -47,10 +52,12 @@ updated_at | datetime | not null
 
   * `user_id` references `users` (user that sent the friend request)
   * `friend_id` references `users` (user that accepted the friend request)
-  
-###`whiskeys`
 
-Columns | Notes
+****
+
+`## whiskeys`
+
+Columns | Data Type | Notes
 --- | --- | ---
 id | integer | not null, primary_key
 name | string | not null, unique
@@ -61,7 +68,9 @@ photo_url | string | not null (default picture)
 created_at | datetime | not null
 updated_at | datetime | not null
 
-###`distilleries`
+****
+
+`## distilleries`
 
 Columns | Data Type | Notes
 --- | --- | ---
@@ -72,7 +81,9 @@ image_url | string | not null (default image)
 created_at | datetime | not null
 updated_at | datetime | not null
 
-###`styles`
+****
+
+`## styles`
 
 Columns | Data Type| Notes
 --- | --- | ---
@@ -82,5 +93,6 @@ description | text | not null
 created_at | datetime | not null
 updated_at | datetime | not null
 
-*My MVP tables are: users, checkins, whiskeys, distilleries, styles.
-*My bonus tables are: friends, comments, cheers, tags (not listed here--need to figure out implementation)
+  * My MVP tables are: users, checkins, whiskeys, distilleries, styles.
+  * My bonus tables are: friends, comments, cheers, tags (not listed here--need to figure out implementation)
+
