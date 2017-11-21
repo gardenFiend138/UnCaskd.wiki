@@ -1,71 +1,86 @@
-### Users
+###`users`
 
-Column | Notes
---- | ---
-id | not null, primary key; integer
-username | not null, unique true; string
-email_address | not null, unique true; string
-password_digest | not null; string
-image_url | optional; string
+Column | Data Type | Notes
+--- | --- | ---
+id | integer | not null, primary key
+username | string | not null, unique, indexed
+email_address | string | not null, unique
+password_digest | string | not null
+session_token | string | not null, unique, indexed
+image_url | string | not null; default image
+created_at | datetime | not null
+updated_at | datetime | not null
 
-### Checkins
 
-Columns | Notes
---- | ---
-id | not null, primary key; integer
-user_id | not null; integer
-body | optional; text
-rating | integer; integer (possibly float)
+###`checkins`
 
-### Comments
+Columns | Data Type | Notes
+--- | --- | ---
+id | integer | not null, primary key
+user_id | integer | not null, indexed, foreign key
+body | text| optional
+rating | float | not null
+created_at | datetime | not null
+updated_at | datetime | not null
 
-Columns | Notes
---- | ---
-id | not null, primary key; integer
-checkin_id | not null; integer
-author_id | not null, foreign key; integer
-body | not null; string
+###`comments`
 
-### Friends
+Columns | Data Type | Notes
+--- | --- | ---
+id | integer| not null, primary key
+checkin_id | integer | not null, foreign key, indexed
+author_id | integer | not null, foreign key, indexed
+body | string| not null
+created_at | datetime | not null
+updated_at | datetime | not null
 
-Columns | Notes
---- | ---
-user_id | not null, foreign key; integer
-friend_id | not null, foreign key; integer
+  * `author_id` references `users`
 
-### Whiskeys
+###`friends`
 
-Columns | Notes
---- | ---
-id | not null, primary_key; integer
-name | not null, unique true; string
-abv | not null (possibly optional?); float
-distillery_id | not null(possibly optional?), foreign key; integer
-style_id | not null, foreign key; integer
-photo_url | optional; string
+Columns | Data Type | Notes
+--- | --- | ---
+user_id | integer | not null, foreign key, indexed
+friend_id | integer | not null, foreign key, indexed
+created_at | datetime | not null
+updated_at | datetime | not null
 
-### Distilleries
-
-Columns | Notes
---- | ---
-id | not null, primary key; integer
-name | not null; string
-location | not null; string
-
-### Cheers
+  * `user_id` references `users` (user that sent the friend request)
+  * `friend_id` references `users` (user that accepted the friend request)
+  
+###`whiskeys`
 
 Columns | Notes
---- | ---
-checkin_id | not null, foreign key; integer
-user_id | not null, foreign key; integer
+--- | --- | ---
+id | integer | not null, primary_key
+name | string | not null, unique
+abv | float | not null (possibly optional?)
+distillery_id | integer | optional, foreign key, indexed
+style_id | integer | not null, foreign key, indexed
+photo_url | string | not null (default picture)
+created_at | datetime | not null
+updated_at | datetime | not null
 
-### Styles
+###`distilleries`
 
-Columns | Notes
---- | ---
-id | not null, primary key; integer
-name | not null; string
-description | not null; text
+Columns | Data Type | Notes
+--- | --- | ---
+id | integer | not null, primary key
+name | string | not null
+location | string | not null
+image_url | string | not null (default image)
+created_at | datetime | not null
+updated_at | datetime | not null
 
-* My MVP tables are: users, checkins, whiskeys, distilleries, styles.
-* My bonus tables are: friends, comments, cheers, tags (not listed here--need to figure out implementation)
+###`styles`
+
+Columns | Data Type| Notes
+--- | --- | ---
+id | integer | not null, primary key
+name | string | not null
+description | text | not null
+created_at | datetime | not null
+updated_at | datetime | not null
+
+*My MVP tables are: users, checkins, whiskeys, distilleries, styles.
+*My bonus tables are: friends, comments, cheers, tags (not listed here--need to figure out implementation)
