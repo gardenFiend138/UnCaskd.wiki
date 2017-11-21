@@ -1,5 +1,3 @@
-## Sample State:
-
 ```javascript
   {
     entities: {
@@ -19,7 +17,6 @@
         id: 1,
         username: 'gardenfiend',
         email_address: 'email@email.com',
-        password_digest: '89879876986487hhfahfp8er0380',
         image_url: 'www.someotherimage.com',
         timestamp:
       },
