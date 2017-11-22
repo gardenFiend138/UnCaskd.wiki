@@ -29,5 +29,5 @@
 
   * search (whiskey, venues, friends)
   * venues (with Google Maps API)
-  * flavor profile tags (bonus)
-  * badges (bonus)
+  * flavor profile tags (for users to select from when checking in)
+  * badges (earned for various checkin 'accomplishments')
