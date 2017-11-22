@@ -18,6 +18,7 @@
         username: 'gardenfiend',
         email_address: 'email@email.com',
         image_url: 'www.someotherimage.com',
+        current_users_friend: boolean,
         timestamp:
       },
       comments: {
@@ -26,10 +27,6 @@
         user_id: 1,
         body: 'Ohh, nice one!',
         timestamp:
-      },
-      friends: {
-        friend_id: 1,
-        user_id: 2
       },
       cheers: {
         checkin_id: 5,
