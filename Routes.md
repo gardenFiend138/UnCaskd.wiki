@@ -1,27 +1,6 @@
-## Frontend Routes
-* `/login`
-* `/signup`
-* `/home` friend checkins
-* `/lounge` all user checkins
-* `/whiskies` whiskey index
-* `/whiskies/new` add a new whiskey
-* `/whiskies/:whiskey_id` whiskey show page
-* `/whiskies/:whiskey_id/edit` edit a whiskey profile
-* `/distilleries` distillery index page
-* `/distilleries/:distillery_id` distillery show page
-* `/distilleries/:distillery_id/edit` edit a distillery page
-* `/users/:user_id` user profile
-* `/checkins/new` create a new checkin
-* `/checkins/:checkin_id` checkin show page
-* `/checkins/:checkin_id/edit` edit a checkin
-* `/checkins/:checkin_id/comment` comment on a checkin
-* `/users/friends` friends index
-
-
-
 ## API Endpoints
 ### `users`
-* `GET /api/users` user show page (profile)
+* `GET /api/users` user index page (profile)
 * `POST /api/users` sign up
 
 ### `whiskies`
@@ -57,4 +36,3 @@
 ### `cheers`
 * `POST /api/cheers` cheers a checkin
 * `DELETE /api/cheers` delete a cheers on a checkin
-
