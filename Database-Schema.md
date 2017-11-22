@@ -1,4 +1,4 @@
-## users
+###`users`
 
 Column | Data Type | Notes
 --- | --- | ---
@@ -13,7 +13,7 @@ updated_at | datetime | not null
 
 ****
 
-## checkins
+###`checkins`
 
 Columns | Data Type | Notes
 --- | --- | ---
@@ -26,14 +26,14 @@ updated_at | datetime | not null
 
 ****
 
-## comments
+###`comments`
 
 Columns | Data Type | Notes
 --- | --- | ---
 id | integer| not null, primary key
 checkin_id | integer | not null, foreign key, indexed
 author_id | integer | not null, foreign key, indexed
-body | string| not null
+body | string | not null
 created_at | datetime | not null
 updated_at | datetime | not null
 
@@ -41,7 +41,7 @@ updated_at | datetime | not null
 
 ****
 
-## cheers
+### `cheers`
 Columns | Data Type | Notes
 --- | --- | ---
 id | integer | primary key, not null
@@ -50,7 +50,7 @@ user_id | integer | foreign key, indexed, not null
 
 ****
 
-## friends
+###`friends`
 
 Columns | Data Type | Notes
 --- | --- | ---
@@ -64,7 +64,7 @@ updated_at | datetime | not null
 
 ****
 
-## whiskies
+###`whiskeys`
 
 Columns | Data Type | Notes
 --- | --- | ---
@@ -79,7 +79,7 @@ updated_at | datetime | not null
 
 ****
 
-## distilleries
+###`distilleries`
 
 Columns | Data Type | Notes
 --- | --- | ---
@@ -92,7 +92,7 @@ updated_at | datetime | not null
 
 ****
 
-## styles
+###`styles`
 
 Columns | Data Type| Notes
 --- | --- | ---
@@ -101,7 +101,4 @@ type | string | not null
 description | text | not null
 created_at | datetime | not null
 updated_at | datetime | not null
-
-  * My MVP tables are: users, checkins, whiskeys, distilleries, styles.
-  * My bonus tables are: friends, comments, cheers, tags (not listed here--need to figure out implementation)
 
