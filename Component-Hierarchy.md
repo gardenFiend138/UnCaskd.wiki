@@ -17,7 +17,7 @@
   * checkin feed(index; button to edit own)
   * navbar
   * footer
-  
+
   * Bonus: search bar(friends, whiskies)
 
 ****
@@ -38,7 +38,6 @@
   * photo_url
 
   * Bonus: flavor profile (tags), location
-
 ****
 
 ### Search (bonus)
