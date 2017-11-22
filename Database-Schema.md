@@ -13,7 +13,7 @@ updated_at | datetime | not null
 
 ****
 
-###`checkins`
+### `checkins`
 
 Columns | Data Type | Notes
 --- | --- | ---
@@ -26,7 +26,7 @@ updated_at | datetime | not null
 
 ****
 
-###`comments`
+### `comments`
 
 Columns | Data Type | Notes
 --- | --- | ---
@@ -50,7 +50,7 @@ user_id | integer | foreign key, indexed, not null
 
 ****
 
-###`friends`
+### `friends`
 
 Columns | Data Type | Notes
 --- | --- | ---
@@ -64,7 +64,7 @@ updated_at | datetime | not null
 
 ****
 
-###`whiskeys`
+### `whiskeys`
 
 Columns | Data Type | Notes
 --- | --- | ---
@@ -79,7 +79,7 @@ updated_at | datetime | not null
 
 ****
 
-###`distilleries`
+### `distilleries`
 
 Columns | Data Type | Notes
 --- | --- | ---
@@ -92,7 +92,7 @@ updated_at | datetime | not null
 
 ****
 
-###`styles`
+### `styles`
 
 Columns | Data Type| Notes
 --- | --- | ---
