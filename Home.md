@@ -2,8 +2,7 @@ Welcome to the UnCaskd wiki!
 
 # UnCaskd Proposal
 
-[UnCaskd Heroku] (https://uncaskd-app.herokuapp.com/) 
-
++ [UnCaskd Heroku](https://uncaskd-app.herokuapp.com/) 
 + [MVP List](https://github.com/gardenFiend138/UnCaskd/wiki/MVP-List)
 + [Schema](https://github.com/gardenFiend138/UnCaskd/wiki/Database-Schema)
 + [Routes](https://github.com/gardenFiend138/UnCaskd/wiki/Routes)
